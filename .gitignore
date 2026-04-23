@@ -1,0 +1,12 @@
+# Godot
+.import/
+.export/
+*.tmp
+*.translation
+*.log
+.mono/
+
+# Editor / Sistema
+.vscode/
+.DS_Store
+

@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://d0wm1vnyf4er4"]
+
+[ext_resource type="PackedScene" uid="uid://f2dwwdq3k12w" path="res://player.tscn" id="1_dopym"]
+[ext_resource type="Texture2D" uid="uid://brc261nmvfoob" path="res://Ground.png" id="2_ootpb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v38iq"]
+size = Vector2(13.03125, 6)
+
+[node name="level1" type="Node2D" unique_id=2042448439]
+
+[node name="Player" parent="." unique_id=997062463 instance=ExtResource("1_dopym")]
+position = Vector2(50, 29)
+
+[node name="Ground" type="StaticBody2D" parent="." unique_id=406275572]
+
+[node name="Sprite2D" type="Sprite2D" parent="Ground" unique_id=261193058]
+position = Vector2(56, 38)
+texture = ExtResource("2_ootpb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground" unique_id=1057403872]
+position = Vector2(55.46875, 38)
+shape = SubResource("RectangleShape2D_v38iq")
+
+[node name="Ground2" type="StaticBody2D" parent="." unique_id=889739218]
+
+[node name="Sprite2D" type="Sprite2D" parent="Ground2" unique_id=597546888]
+position = Vector2(69, 38)
+texture = ExtResource("2_ootpb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground2" unique_id=1897627077]
+position = Vector2(68.5, 38)
+shape = SubResource("RectangleShape2D_v38iq")
+
+[node name="Ground3" type="StaticBody2D" parent="." unique_id=1001365512]
+
+[node name="Sprite2D" type="Sprite2D" parent="Ground3" unique_id=108735721]
+position = Vector2(43, 38)
+texture = ExtResource("2_ootpb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground3" unique_id=495646709]
+position = Vector2(42.515625, 38)
+shape = SubResource("RectangleShape2D_v38iq")
